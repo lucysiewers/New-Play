@@ -324,7 +324,9 @@ if st.button("Generate Recommendation", type="primary"):
         except Exception as e:
             st.error("Unable to generate a recommendation.")
             st.write("Error type:", type(e).__name__)
-            st.write("Status code:", getattr(e, "status_code", "Unknown"))
+            st.write("Status code:", getattre(e, "code", "Unknown"))
+            st.write("Error status:", getattr(e, "status", "Unknown"))
+            
 
 if "recommendation" in st.session_state:
     st.markdown(st.session_state["recommendation"])
