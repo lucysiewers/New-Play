@@ -321,11 +321,10 @@ if st.button("Generate Recommendation", type="primary"):
     with st.spinner("Analyzing results with Gemini..."):
         try:
             st.session_state["recommendation"] = app.recommendation()
-        except Exception:
-            st.error(
-                "Unable to generate a recommendation. "
-                "Please check the API configuration or try again later."
-            )
+        except Exception as e:
+            st.error("Unable to generate a recommendation.")
+            st.write("Error type:", type(e).__name__)
+            st.write("Status code:", getattr(e, "status_code", "Unknown"))
 
 if "recommendation" in st.session_state:
     st.markdown(st.session_state["recommendation"])
