@@ -140,7 +140,7 @@ def generate_recommendation(app):
     key = st.secrets["GOOGLE_API_KEY"]
     client = genai.Client(api_key=key)
 
-    MODEL = "gemini-flash-lite-latest"
+    MODEL = "gemini-3.5-flash-lite"
 
     ratings = app.ratings()
     demand = app.demand()
