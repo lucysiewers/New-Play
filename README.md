@@ -9,6 +9,14 @@ Game developers face the difficult decision of determining what type of game to 
 
 With so much data available, it can be difficult for developers to identify which genres present the best opportunities. Next Play analyzes this data and provides a recommendation to help developers make a more informed business decision. 
 
+## Live Web App (Extra Credit)
+
+Next Play is also available as an interactive web application built using Streamlit and deployed on Streamlit Community Cloud.
+
+[Launch the Next Play Web App](https://lucysiewers-new-play-app-0z9z3u.streamlit.app/)
+
+The web app allows users to explore game genre ratings, market competition, estimated ownership, and player engagement through interactive tables and charts. Users can also generate an AI-powered game development recommendation using Google Gemini.
+
 
 ## What it does
 My app answers three questions:
@@ -27,6 +35,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 ## Built with
 - Python and pandas, in Google Colab
 - Google Gemini API
+- Streamlit: For creating and deploying an interactive web application.
 
 ## How to run it
 1. Download the Steam games CSV file from this repository and make sure it is named steam_games.csv
@@ -104,7 +113,7 @@ be reviewed for accuracy.
 **Tools used:** ChatGPT and Google Gemini.
 
 **What I asked AI:** I used ChatGPT to help develop my
-Python code, troubleshoot errors, and give me suggestions for lines of code if I was stuck or needed to do something that I hadn't learned yet. I used Google Gemini in colab to help debug my lines of code or to explain errors if what I wrote wasn't working. 
+Python code, troubleshoot errors, and give me suggestions for lines of code if I was stuck or needed to do something that I hadn't learned yet. I used Google Gemini in colab to help debug my lines of code or to explain errors if what I wrote wasn't working. I also used ChatGPT to help adapt my original Python notebook into a Streamlit web application and troubleshoot errors during deployment for the extra credit portion of the project.
 
 **What I changed:** I revised the suggested code to fit my
 dataset and business questions, improved the formatting of
