@@ -25,7 +25,7 @@ My app answers three questions:
 2. **Which genres have many players but few games?**
    The app identifies genres with fewer than 200 games in the dataset and ranks them by their average estimated number of owners per game. This helps identify potential opportunities with relatively low competition. 
 3. **Which genres have the highest player engagement?**
-   The app calculates average playtime, average estimated ownership, and estimated  average total hours played per game for each genre. It ranks genres by estimated average total hours player per game.
+   The app calculates average playtime, average estimated ownership, and estimated  average total hours played per game for each genre. It ranks genres by estimated average total hours played per game.
 
 After answering these three subquestions, the app uses the Google Gemini API to analyze the results and recommend a genre for the developer's next game. Gemini also provides supporting statistics, suggested game features, and potential risks and limitations. 
 
@@ -112,17 +112,13 @@ be reviewed for accuracy.
 
 **Tools used:** ChatGPT and Google Gemini.
 
-**What I asked AI:** I used ChatGPT to help develop my
-Python code, troubleshoot errors, and give me suggestions for lines of code if I was stuck or needed to do something that I hadn't learned yet. I used Google Gemini in colab to help debug my lines of code or to explain errors if what I wrote wasn't working. I also used ChatGPT to help adapt my original Python notebook into a Streamlit web application and troubleshoot errors during deployment for the extra credit portion of the project.
+**What I asked AI:** I used ChatGPT to help develop my Python code, troubleshoot errors, and give me suggestions for lines of code if I was stuck or needed to do something that I hadn't learned yet. I used Google Gemini in colab to help debug my lines of code or to explain errors if what I wrote wasn't working. I also used ChatGPT to help adapt my original Python notebook into a Streamlit web application and troubleshoot errors during deployment for the extra credit portion of the project.
 
-**What I changed:** I revised the suggested code to fit my
-dataset and business questions, improved the formatting of
-my outputs, removed unnecessary code, and refined the Gemini
-prompt to improve the accuracy of its recommendations.
+**What I changed:** I revised the suggested code to fit my dataset and business questions, improved the formatting of my outputs, removed unnecessary code, and refined the Gemini prompt to improve the accuracy of its recommendations.
 
 **What I wrote myself:** I developed my business question and subquestions and wrote portions of the Python code using concepts we learned in class. When i encountered difficulties, I used ChatGPT to help troubleshoot and improve my code to meet the needs of my project. 
 
-**My understanding:** Through this project, I developed a better understanding of how functions, classes, pandas, and APIs can work together to answer business questions. I reviewed the AI-generated code and worked to understand how each line contributes to the overall functionality of my app. 
+**My understanding:** Through this project, I developed a better understanding of how functions, classes, pandas, and APIs can work together to answer business questions. When AI helped me write a line of code, I made sure to understand the line of code that it was helping me with. 
 ## Author
 Lucy Siewers
 
