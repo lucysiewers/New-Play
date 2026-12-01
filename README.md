@@ -12,12 +12,12 @@ With so much data available, it can be difficult for developers to identify whic
 
 ## What it does
 My app answers three questions:
-1. ** Which genres have the best rated games? **
+1. **Which genres have the best rated games?**
    The app calculates the average positive review percentage for each genre and displays the top 10 highest-rated genres. 
-3. **Which genres have many players but few games?**
+2. **Which genres have many players but few games?**
    The app identifies genres with fewer than 200 games in the dataset and ranks them by their average estimated number of owners per game. This helps identify potential opportunities with relatively low competition. 
-5. **Which games have the most players that play for a long time?**
-   The app calculates average playtime, average estimated ownership, and estimated  average total hours played per game for each genre. It ranks genres by estimated average total hours player per game 
+3. **Which genres have the highest player engagement?**
+   The app calculates average playtime, average estimated ownership, and estimated  average total hours played per game for each genre. It ranks genres by estimated average total hours player per game.
 
 After answering these three subquestions, the app uses the Google Gemini API to analyze the results and recommend a genre for the developer's next game. Gemini also provides supporting statistics, suggested game features, and potential risks and limitations. 
 
@@ -29,8 +29,8 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - Google Gemini API
 
 ## How to run it
-1. Download `steam_games.csv` from this repository.
-2. Upload the CSV file to a folder in your Google Drive.
+1. Download the Steam games CSV file from this repository and make sure it is named steam_games.csv
+2. Upload the CSV file to My Drive in Google Drive or a folder no more than three levels deep.
 3. Open `New_Play.ipynb` in Google Colab.
 4. Obtain a Gemini API key from
    [Google AI Studio](https://aistudio.google.com/apikey).
@@ -111,9 +111,9 @@ dataset and business questions, improved the formatting of
 my outputs, removed unnecessary code, and refined the Gemini
 prompt to improve the accuracy of its recommendations.
 
-**What I wrote myself:** I wrote a lot of the small lines of code within my work. I used the knowledge that I had and wrote the code to the best of my ability and used Chat GPT to edit it and make it work better to my needs. 
+**What I wrote myself:** I developed my business question and subquestions and wrote portions of the Python code using concepts we learned in class. When i encountered difficulties, I used ChatGPT to help troubleshoot and improve my code to meet the needs of my project. 
 
-**My understanding:** I understand that different functions and classes can be used for the same data set. I know have a better understanding of how code builds on each other and that one line can be used in many different ways.  
+**My understanding:** Through this project, I developed a better understanding of how functions, classes, pandas, and APIs can work together to answer business questions. I reviewed the AI-generated code and worked to understand how each line contributes to the overall functionality of my app. 
 ## Author
 Lucy Siewers
 
